@@ -10,20 +10,6 @@ Nexahub is a E-commerce platform .This ecommerce store enable two main different
 2. Admins manage and control the entire store components 
 
 
-## Demo
-
-This application is deployed on Render Please check it out : [here](https://nexahub.netlify.app/).
-
-if you want to see ADMIN panel then login with =>
-
-email : admin@admin
-password : 1234567890
-
-
-check payement working  with  this dummy card =>
-
-card number = 371449635398431
-Tip: Enter a future expiration date and a 3-digit CVV, or 4-digit CVV for American Express, to proceed.
 
 ## Screenshots
 
